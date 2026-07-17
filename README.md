@@ -4,7 +4,7 @@ im a hacker at [hack club](https://hackclub.com) building stuff at the intersect
 
 ## what im working on
 
-- **[the pokemon WebOS](https://github.com/sahilchess/Pokemon-Web-OS)** — a pokemon themed webOS
+- **[onekey](onekey.hackclub.com)** — a hack club YSWS where you build projects that only use one key
 - **[Prepping for USACO](USACO.org)** — worldwide competitive programming competitions
 <!-- - **[sampletext](samplelink)** — sample desc -->
 
@@ -49,9 +49,9 @@ im a hacker at [hack club](https://hackclub.com) building stuff at the intersect
 
 ![Sahils's GitHub stats](https://github-readme-stats.hackclub.dev/api/wakatime?username=814&api_domain=hackatime.hackclub.com&theme=solarized-dark&custom_title=Hackatime+Stats&layout=compact&cache_seconds=0&langs_count=8
 )
-
+<!--
 ![Sahils's GitHub stats](https://github-readme-stats.vercel.app/api?username=sahilchess&show_icons=true&theme=radical)
-
+-->
 
 
 
