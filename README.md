@@ -4,10 +4,10 @@ im a hacker at [hack club](https://hackclub.com) building stuff at the intersect
 
 ## what im working on
 
-- **[onekey](onekey.hackclub.com)** — a hack club YSWS where you build projects that only use one key
-- **[stardance!](stardance.space)** — The largest STEM event of the summer: make anything you want and earn free prizes. In partnership with NASA, AMD, and GitHub.
+- **[keystone](https://github.com/sahilchess/keystone)** — making a crazy project a reality with [#unfold](https://unfold.hackclub.com)
+- **[stardance!](https://stardance.space)** — The largest STEM event of the summer: make anything you want and earn free prizes. In partnership with NASA, AMD, and GitHub.
 - **[unfold!](https://unfold.hackclub.com/)** — a chance to make a crazy idea a reality
-- **[Prepping for USACO](USACO.org)** — worldwide competitive programming competitions
+- **[Prepping for USACO](https://USACO.org)** — worldwide competitive programming competitions
 <!-- - **[sampletext](samplelink)** — sample desc -->
 
 ## tools i use
