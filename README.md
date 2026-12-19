@@ -1,12 +1,11 @@
-# hey im sahil 👋
+# hey im [sahil](https://sahildasari.dev) 👋
 
 im a hacker at [hack club](https://hackclub.com) building stuff at the intersection of hardware and software
 
 ## what im working on
 
 - **[keystone](https://github.com/sahilchess/keystone)** — making a crazy project a reality with [#unfold](https://unfold.hackclub.com)
-- **[stardance!](https://stardance.space)** — The largest STEM event of the summer: make anything you want and earn free prizes. In partnership with NASA, AMD, and GitHub.
-- **[unfold!](https://unfold.hackclub.com/)** — a chance to make a crazy idea a reality
+- **[phantom!](https://phantom.hackclub.com)** — build creative projects for 50 hours, then fly to an escape room hackathon in Philadelphia
 - **[Prepping for USACO](https://USACO.org)** — worldwide competitive programming competitions
 <!-- - **[sampletext](samplelink)** — sample desc -->
 
@@ -49,11 +48,6 @@ im a hacker at [hack club](https://hackclub.com) building stuff at the intersect
 
 ## my stats
 
-![Sahils's GitHub stats](https://github-readme-stats.hackclub.dev/api/wakatime?username=814&api_domain=hackatime.hackclub.com&theme=blue-green&custom_title=Hackatime+Stats&layout=compact&cache_seconds=0&langs_count=8)
-<!--
-![Sahils's GitHub stats](https://github-readme-stats.vercel.app/api?username=sahilchess&show_icons=true&theme=radical)
--->
-
-
+![Sahils's Hackatime stats](https://github-readme-stats.hackclub.dev/api/wakatime?username=814&api_domain=hackatime.hackclub.com&theme=blue-green&custom_title=Hackatime+Stats&layout=compact&cache_seconds=0&langs_count=8)[![Sahil's GitHub stats](https://github-stats-extended.vercel.app/api/?username=sahilchess&show_icons=true&theme=calm&rank_icon=github&include_all_commits=true&custom_title=Sahil's+Stats&disable_animations=true&number_format=long&show=prs_merged_percentage,prs_reviewed)](https://github-stats-extended.vercel.app/api/?username=sahilchess&show_icons=true&theme=calm&rank_icon=github&include_all_commits=true&custom_title=Sahil's+Stats&disable_animations=true&number_format=long&show=prs_merged_percentage,prs_reviewed)
 
 
