@@ -52,5 +52,5 @@ im a hacker at [hack club](https://hackclub.com) building stuff at the intersect
 
 <a href="https://github.com/sahilchess"><img src="https://skillicons.dev/icons?i=github" width="48" height="48" alt="GitHub" /></a>
 <a href="https://hackati.me/sahilchess"><img src="./icons/hackatime.png" width="48" height="48" alt="Hackatime" /></a>
-<a href="https://hackclub.com/slack"><img src="https://assets.hackclub.com/icon-rounded.svg" width="48" height="48" alt="Hack Club Slack" /></a>
+<a href="https://hackclub.enterprise.slack.com/team/U05D9BJD4UC"><img src="https://assets.hackclub.com/icon-rounded.svg" width="48" height="48" alt="Hack Club Slack" /></a>
 <!-- <a href="mailto:you@email.com"><img src="./icons/gmail.png" width="48" height="48" /></a> -->
