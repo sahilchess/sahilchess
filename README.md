@@ -48,6 +48,8 @@ im a hacker at [hack club](https://hackclub.com) building stuff at the intersect
 
 ## my stats
 
-![Sahils's Hackatime stats](https://github-readme-stats.hackclub.dev/api/wakatime?username=814&api_domain=hackatime.hackclub.com&theme=blue-green&custom_title=Hackatime+Stats&layout=compact&cache_seconds=0&langs_count=8)[![Sahil's GitHub stats](https://github-stats-extended.vercel.app/api/?username=sahilchess&show_icons=true&theme=calm&rank_icon=github&include_all_commits=true&custom_title=Sahil's+Stats&disable_animations=true&number_format=long&show=prs_merged_percentage,prs_reviewed)](https://github-stats-extended.vercel.app/api/?username=sahilchess&show_icons=true&theme=calm&rank_icon=github&include_all_commits=true&custom_title=Sahil's+Stats&disable_animations=true&number_format=long&show=prs_merged_percentage,prs_reviewed)
+![Sahils's Hackatime stats](https://github-readme-stats.hackclub.dev/api/wakatime?username=814&api_domain=hackatime.hackclub.com&theme=transparent&custom_title=Hackatime+Stats&layout=compact&cache_seconds=0&langs_count=8)
+
+[![Sahil's GitHub stats](https://github-stats-extended.vercel.app/api/?username=sahilchess&show_icons=true&theme=calm&rank_icon=github&include_all_commits=true&custom_title=Sahil's+Stats&disable_animations=true&number_format=long&show=prs_merged_percentage,prs_reviewed)](https://github-stats-extended.vercel.app/api/?username=sahilchess&show_icons=true&theme=calm&rank_icon=github&include_all_commits=true&custom_title=Sahil's+Stats&disable_animations=true&number_format=long&show=prs_merged_percentage,prs_reviewed)
 
 
