@@ -92,7 +92,7 @@ more on [my website](https://sahildasari.dev)
 ## 📊 my stats
 
 <p align="center">
-<a href="https://hackati.me/sahilchess"><img height="170" src="https://github-readme-stats.hackclub.dev/api/wakatime?username=814&api_domain=hackatime.hackclub.com&theme=calm&custom_title=Hackatime+Stats&layout=compact&cache_seconds=0&langs_count=7&hide=lapse,lookout,scene,markdown,other,text,json,image,godot%20resource" alt="Sahil's Hackatime stats" /></a>
+<a href="https://hackati.me/sahilchess"><img height="170" src="https://github-readme-stats.hackclub.dev/api/wakatime?username=814&api_domain=hackatime.hackclub.com&theme=codeSTACKr&custom_title=Hackatime+Stats&layout=compact&cache_seconds=0&langs_count=8" /></a>
 <img height="170" src="https://github-stats-extended.vercel.app/api/?username=sahildasari&show_icons=true&theme=calm&hide_rank=true&include_all_commits=true&custom_title=Sahil's+Stats&disable_animations=true&number_format=long&show=prs_merged" alt="Sahil's GitHub stats" />
 </p>
 
